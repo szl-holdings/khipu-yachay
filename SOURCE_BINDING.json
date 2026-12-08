@@ -1,1 +1,7 @@
-[object Object]
+{
+  "expected_source_sha": "9362d037163dfa795b540be001ada982588521c3",
+  "model_source_sha256": "bf346facd30fa7abdabdb2dc8f5aa67058c122f98a7cf2b2d626f5cd03470646",
+  "publication_state": "STAGED_NOT_UPLOADED",
+  "schema": "szl.khipu-yachay.github-source-binding/v0",
+  "source_repo": "szl-holdings/szl-khipu"
+}
