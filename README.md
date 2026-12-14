@@ -2,10 +2,22 @@
 
 Operational GitHub-side source mirror of the Hugging Face Space [SZLHOLDINGS/khipu-yachay](https://huggingface.co/spaces/SZLHOLDINGS/khipu-yachay), wired by the estate wiring lap on 2026-12-08. This repo carries the Space frontend, backend and Dockerfile so the app builds and runs from GitHub, aligned with the live Space.
 
+## Scope and data boundary
+
+This repository is the GitHub-side source mirror of the SZLHOLDINGS/khipu-yachay Hugging Face Space. The research preview displays a modern cord-arithmetic demonstration, a 702-identifier citation index from Open Khipu Repository v2.1.0, and a tiny supervised intent-router. The intent-router's stated training text is synthetic-only: it is trained on synthetic authored text and does not use an archaeological corpus as training labels.
+
 ## Run it
 
 - ```bash
 docker build -t khipu-yachay . && docker run -p 7860:7860 khipu-yachay
+## What this is NOT
+
+- The preview does not decode historical khipus.
+- The intent-router does not use an archaeological corpus as training labels.
+- The preview does not load the separate 1.5B Khipu weights.
+- A classifier score is not truth.
+- The Space is not live merely because source exists; publication must be pinned to a reviewed, merged GitHub revision with source-byte readback.
+
 ```
 - Live instance: https://huggingface.co/spaces/SZLHOLDINGS/khipu-yachay
 
