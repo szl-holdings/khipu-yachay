@@ -74,7 +74,7 @@ source-byte readback.** The Space is not live merely because source exists.
 
 A receipt-bearing dataset of the [SZL Holdings](https://huggingface.co/SZLHOLDINGS) estate: every artifact family carries its dated audit and source links.
 
-- **Repo:** [SZLHOLDINGS/khipu-yachay](https://huggingface.co/SZLHOLDINGS/khipu-yachay)
+- **Repo:** [SZLHOLDINGS/khipu-yachay](https://huggingface.co/spaces/SZLHOLDINGS/khipu-yachay)
 - **Canonical source:** https://github.com/szl-holdings (org)
 
 <p><img src="assets/szl-card/mesh-receipts.svg" alt="Receipt families" width="720" /></p>
